@@ -1,1 +1,43 @@
-PLACEHOLDER
+{
+  "edition": "2026",
+  "clubName": "MKC",
+  "tagline": "Ein Jahr. Viele Geschichten.",
+  "statusNote": "DEMO-DATEN – BITTE DURCH ECHTE ZAHLEN ERSETZEN",
+  "stats": {
+    "newspapers": 1284,
+    "membersStart": 31,
+    "newMembers": 11,
+    "membersNow": 42,
+    "events": 9,
+    "competitions": 3,
+    "jjpPlacement": "TOP 3",
+    "socialPosts": 76,
+    "merchItems": 58,
+    "editorialPieces": 94,
+    "designProjects": 27
+  },
+  "highlights": [
+    {
+      "eyebrow": "PRINT MOMENT",
+      "title": "Schwarz auf weiß.",
+      "copy": "1.284 Zeitungen voller Ideen, Perspektiven und Geschichten.",
+      "number": "1.284",
+      "unit": "ZEITUNGEN"
+    },
+    {
+      "eyebrow": "COMMUNITY MOMENT",
+      "title": "Aus einer Crew wurde eine Community.",
+      "copy": "11 neue Menschen haben 2026 ihren Platz im MKC gefunden.",
+      "number": "+11",
+      "unit": "NEUE MITGLIEDER"
+    },
+    {
+      "eyebrow": "COMPETITION MOMENT",
+      "title": "Auf dem Treppchen.",
+      "copy": "Beim JJP hat der MKC einen Platz unter den Top 3 erreicht.",
+      "number": "TOP 3",
+      "unit": "JJP PLATZIERUNG"
+    }
+  ],
+  "closing": "Auf alles, was wir gemeinsam möglich gemacht haben. Und auf das, was als Nächstes kommt."
+}
