@@ -22,7 +22,7 @@ function render(data){
  metric(5,'GESTALTUNG','Aus Ideen wurde ein fertiges Layout.',s.designProjects,'DESIGNPROJEKTE'),
  metric(6,'SOCIAL MEDIA','Auch online war einiges los.',s.socialPosts,'SOCIAL-MEDIA-POSTS'),
  metric(7,'UNTERWEGS','Wir haben Menschen zusammengebracht.',s.events,'VERANSTALTUNGEN'),
- metric(1,'WETTBEWERBE','Wir haben uns der Herausforderung gestellt.',s.competitions,'WETTBEWERBE'),
+ metric(1,'AUF DEM PRÜFSTAND','Wir haben uns der Herausforderung gestellt.',s.competitions,'WETTBEWERBE'),
  metric(2,'MERCH','Ein Stück MKC zum Mitnehmen.',s.merchItems,'MERCH-ITEMS'),
  slide(5,'EIN BESONDERER MOMENT','<div class="jjp reveal delay-1">'+safe(s.jjpPlacement)+'</div><div class="jjp-label reveal delay-2">JJP · PLATZIERUNG</div><p class="subline reveal delay-3">Ein Ergebnis, das bleibt.</p>'),
  slide(6,'WAS BLEIBT','<h2 class="headline reveal delay-1">MEHR ALS<br><span class="accent">ZAHLEN.</span></h2><div class="moment-list reveal delay-2">'+(data.highlights||[]).map(x=>'<span class="moment">'+safe(x.title)+'</span>').join('')+'</div>'),
