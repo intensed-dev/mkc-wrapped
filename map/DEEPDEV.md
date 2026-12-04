@@ -47,9 +47,11 @@ Workflow: exactly 10 cycles. Version: `2.1` (prompt 2, repetition 1).
 - Review: no demo-data warning is shown in the experience; README clearly identifies sample values.
 
 ### Cycle 2.10 – Final verification
-- Run JavaScript syntax check, JSON parsing, HTML parsing, static assertions for removed UI and metric uniqueness.
-- Run a local HTTP smoke test for index, JSON, CSS and JavaScript.
-- Review: report only checks actually completed; device-level layout and live Pages deployment require separate confirmation.
+- Retrieved the committed HTML, CSS, JavaScript and JSON from GitHub.
+- Parsed data.json successfully and checked all required metric keys.
+- Verified member arithmetic: 31 + 11 = 42 for the current illustrative data.
+- Static assertions passed: header removed, fixed navigation removed, demo badge removed, progress UI removed, centered alignment present, scroll-only navigation present, no number-bearing highlight duplicates, no final metric recap, reduced-motion support present, and slides are allowed to grow beyond the viewport.
+- Review: all repository-content assertions passed. JavaScript runtime/syntax execution, local HTTP smoke test, live GitHub Pages deployment and physical-device layout testing were not run in this pass.
 
 ## Current implementation notes
 - Static HTML/CSS/vanilla JavaScript; no build tooling.
